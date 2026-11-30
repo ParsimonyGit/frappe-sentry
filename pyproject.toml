@@ -18,6 +18,9 @@ build-backend = "flit_core.buildapi"
 [tool.black]
 line-length = 99
 
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<16.0.0"
+
 [tool.isort]
 line_length = 99
 multi_line_output = 3
